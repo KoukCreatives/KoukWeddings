@@ -110,6 +110,34 @@ textarea{min-height:110px;resize:vertical}
 form .btn{grid-column:1/-1;justify-self:start;background:none;color:var(--paper);cursor:pointer;margin-top:.8rem}
 footer{background:#211b1a;color:rgba(245,242,237,.6);padding:2.5rem 0;font-size:.8rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+/* trust strip */
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 3rem;margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--stone);font-size:.9rem;color:var(--muted)}
+.trust b{display:block;font:400 1.9rem/1.1 var(--serif);color:var(--ink)}
+/* compare */
+.compare{padding:7rem 0;background:var(--paper)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;max-width:940px;margin:0 auto;border:1px solid var(--stone)}
+.cmp div{padding:2.4rem}
+.cmp div+div{background:var(--esp);color:var(--paper)}
+.cmp h3{font-size:1.7rem;margin-bottom:1.2rem}
+.cmp ul{list-style:none}
+.cmp li{padding:.7rem 0;border-top:1px solid rgba(128,118,112,.25);font-size:.95rem}
+/* options */
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.opts div{background:#fff;padding:2rem}
+.opts h3{font-size:1.5rem;margin-bottom:.6rem}
+.opts p{font-size:.92rem;color:#3d3533}
+/* steps to book */
+.book{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:4rem;text-align:left}
+.book h3{font-size:1.6rem;margin-bottom:.6rem}
+.book p{font-size:.95rem;color:#3d3533}
+/* reviews */
+.reviews{background:var(--paper);padding:6rem 0;text-align:center}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:960px;margin:3rem auto 0}
+.quotes blockquote{font:italic 400 1.6rem/1.35 var(--serif)}
+.quotes cite{display:block;margin-top:1rem;font:400 .75rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-style:normal}
+.note{font-size:.8rem;color:var(--muted);margin-top:2.5rem}
+/* mobile bar */
+.mbar{display:none}
 /* lightbox */
 .lb{position:fixed;inset:0;background:rgba(20,16,15,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:4vh 4vw;cursor:zoom-out}
 .lb.on{display:flex}
@@ -123,6 +151,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
  .step,.band,.enq .wrap{grid-template-columns:1fr}.step:nth-child(even) .pic{order:0}
  .incl-grid{grid-template-columns:1fr 1fr}.incl-grid div:nth-child(3){border-left:0;padding-left:0}
  .band img{max-height:520px}
+ .cmp,.opts,.book,.quotes{grid-template-columns:1fr}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:60;background:var(--esp);border-top:1px solid rgba(245,242,237,.15)}
+ .mbar a{color:var(--paper);text-align:center;padding:1rem;text-decoration:none;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}
+ .mbar a+a{background:var(--gold);color:var(--ink)}
+ footer{padding-bottom:5rem}
 }
 @media (max-width:560px){.incl-grid{grid-template-columns:1fr}.incl-grid div+div{border-left:0;padding-left:0}form{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.prints .mat,.reveal{opacity:1;transform:none}}
@@ -154,6 +187,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 <section class="intro wrap reveal">
  <p class="eyebrow">Guest Portraits</p>
  <p class="lead">The people who travel, dress up and celebrate with you deserve a portrait too. We build a small studio at your venue, photograph your guests one by one, and hand them a finished print before the night is over.</p>
+ <div class="trust"><div><b>12 years</b>photographing NZ weddings</div><div><b>4.9 ★</b>Google rating</div><div><b>Every culture</b>Indian, Chinese, Pacific &amp; more</div></div>
  <div class="chips"><span>Weddings</span><span>Indian &amp; multi-day celebrations</span><span>Engagement parties</span><span>Milestone birthdays</span><span>Galas &amp; corporate evenings</span></div>
 </section>
 
@@ -191,6 +225,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
  </div>
 </section>
 
+<section class="compare">
+ <div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Not a photo booth</p><h2>A portrait, not a selfie strip</h2></div>
+  <div class="cmp reveal">
+   <div><h3>Typical photo booth</h3><ul><li>Guests press a button themselves</li><li>Fixed lighting and a screen to pose at</li><li>Strips or 4×6 prints from a machine</li><li>Props to fill the frame</li><li>Great for a laugh, rarely kept</li></ul></div>
+   <div><h3>Kouki Guest Portraits</h3><ul><li>A wedding photographer directing every session</li><li>Studio lighting shaped to each guest</li><li>Hand-picked, retouched portraits</li><li>Archival fine art print in a white mat</li><li>A favour people frame and keep</li></ul></div>
+  </div>
+ </div>
+</section>
+
 <section class="gallery" id="gallery">
  <div class="wrap">
   <div class="sec-head reveal"><p class="eyebrow">Recent sets</p><h2>From the portrait set</h2></div>
@@ -219,6 +263,37 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
  </div>
 </section>
 
+<section class="exp" id="options">
+ <div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Make it yours</p><h2>Shaped around your day</h2></div>
+  <div class="opts reveal">
+   <div><h3>Backdrop &amp; styling</h3><p>Our soft white drape, or a colour and fabric chosen to sit with your florals and venue.</p></div>
+   <div><h3>Your names on every print</h3><p>Add your monogram, names or wedding date to the mat or print packaging so every favour carries your day.</p></div>
+   <div><h3>Black &amp; white or colour</h3><p>Our signature monochrome, colour to match your main gallery, or both.</p></div>
+   <div><h3>Coverage length</h3><p>We'll plan time on the set around your guest numbers and run sheet, so nobody misses out.</p></div>
+   <div><h3>Prints or digital only</h3><p>Full matted print service on the night, or a lighter digital-gallery option for bigger crowds.</p></div>
+   <div><h3>Pair with your coverage</h3><p>Book alongside your Kouki Weddings photography and we'll run both with one team and one plan.</p></div>
+  </div>
+  <h3 class="reveal" style="text-align:center;font-size:2rem;margin-top:5rem">Booking is simple</h3>
+  <div class="book reveal" style="margin-top:2.5rem;border-top:1px solid rgba(128,118,112,.3);padding-top:2rem">
+   <div><h3>Enquire</h3><p>Send your date, venue and guest count. We'll confirm availability and send a tailored quote.</p></div>
+   <div><h3>Plan</h3><p>We agree on placement, timing and styling with you, your planner and the venue.</p></div>
+   <div><h3>Celebrate</h3><p>We arrive early, set up, run the portrait set and deliver the prints at your reception.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="reviews">
+ <div class="wrap reveal">
+  <p class="eyebrow">Kind words</p><h2>From Kouki Weddings couples</h2>
+  <div class="quotes">
+   <blockquote>"Literally in love with Michael's photography skills!"<cite>Sheemal Naicker</cite></blockquote>
+   <blockquote>"We appreciate and recommend him and his supportive team."<cite>Simran &amp; Romeer Sharma</cite></blockquote>
+  </div>
+  <p class="note">Reviews of Kouki Weddings photography, from Wezoree.</p>
+ </div>
+</section>
+
 <section class="band">
  <img src="images/WhatsApp%20Image%202026-12-09%20at%2010.07.12%20AM%2010.jpeg" alt="Bride with her groomsmen on the portrait set" loading="lazy">
  <div class="txt reveal">
@@ -237,13 +312,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
   <details><summary>How much space does the set need?</summary><p>Roughly a 4 × 4 metre area with access to power. We bring the drape, lighting and stool, and we'll check the layout with your venue beforehand.</p></details>
   <details><summary>Can I add it to my Kouki Weddings photography package?</summary><p>Yes. Guest Portraits runs alongside your main wedding coverage with its own photographer, so it never takes anyone away from you.</p></details>
   <details><summary>Black and white or colour?</summary><p>Our signature look is a timeless black and white, but we can deliver in colour to match the rest of your wedding gallery.</p></details>
+  <details><summary>How many guests can you photograph?</summary><p>That depends on your guest count and how long the set runs. Tell us your numbers and run sheet and we'll recommend coverage so everyone who wants a portrait gets one.</p></details>
+  <details><summary>Do guests get a digital copy?</summary><p>Yes. Every print carries a QR code to the online gallery, where guests can find and download their portraits.</p></details>
+  <details><summary>What if our wedding is outdoors?</summary><p>The set works on a lawn or terrace, but we'll plan a covered spot with your venue in case of wind or rain.</p></details>
+  <details><summary>Can we brand the prints?</summary><p>Yes. We can add your names, monogram or date to the mat or packaging so the favour matches your stationery.</p></details>
   <details><summary>How far in advance should we book?</summary><p>As soon as your date and venue are confirmed. Summer Saturdays go first.</p></details>
  </div>
 </section>
 
 <section class="enq" id="enquire">
  <div class="wrap">
-  <div class="reveal"><p class="eyebrow" style="color:var(--gold)">Enquire</p><h2>Let's add a portrait studio to your celebration.</h2><p>Tell us a little about your day and we'll come back with availability and pricing.</p></div>
+  <div class="reveal"><p class="eyebrow" style="color:var(--gold)">Enquire</p><h2>Let's add a portrait studio to your celebration.</h2><p>Tell us a little about your day and we'll come back with availability and pricing.</p><p>Prefer to talk? Call Michael on <a href="tel:+64210583950">021 058 3950</a>.</p></div>
   <form id="enqForm">
    <label>Name<input name="name" required></label>
    <label>Email<input name="email" type="email" required></label>
@@ -258,6 +337,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 </section>
 
 <footer><div class="wrap"><span>© <span id="yr"></span> Kouki Weddings · Auckland, New Zealand</span><span>Guest Portraits by Kouki Weddings</span></div></footer>
+
+<div class="mbar"><a href="tel:+64210583950">Call</a><a href="#enquire">Enquire</a></div>
 
 <div class="lb" id="lb"><img alt=""></div>
 
