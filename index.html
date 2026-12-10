@@ -61,8 +61,9 @@ header.scrolled{background:rgba(43,36,35,.96);padding:.9rem 0}
 .offer h3{font-size:1.85rem}
 .offer h3::after{content:"";display:block;width:42px;height:1px;background:var(--gold);margin:.9rem auto 1rem}
 .offer p{color:#3d3533;padding:0 1rem}
-.plus{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;max-width:820px;margin:4rem auto 0;padding:1.5rem 2.5rem;background:var(--esp);color:var(--paper);border-radius:999px;text-align:center}
-.plus em{font:italic 400 1.7rem/1 var(--serif);color:#dcc39b}
+.plus{display:flex;align-items:center;gap:1.8rem;max-width:960px;margin:4.5rem auto 0;text-align:center;color:#3d3533}
+.plus::before,.plus::after{content:"";flex:1;height:1px;background:var(--gold);opacity:.7}
+.plus em{font:italic 400 1.75rem/1 var(--serif);color:#a5865c;margin-right:.25rem}
 
 /* gallery */
 .gallery{background:var(--stone)}
@@ -102,7 +103,7 @@ footer{background:#211b1a;color:rgba(245,242,237,.7);padding:2rem 0;font-size:.9
 @media (max-width:860px){
  .prints .l,.prints .r{display:none}.prints .c{width:min(78vw,360px)}
  .offer,form{grid-template-columns:1fr}
- .plus{border-radius:18px;padding:1.4rem 1.6rem}
+ .plus{gap:1rem}
  .mbar{display:block;position:fixed;inset:auto 0 0;z-index:60}
  .mbar a{display:block;text-align:center;padding:1.1rem;background:linear-gradient(135deg,#dcc39b,#b89b72 55%,#a5865c);color:var(--ink);text-decoration:none;font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:.85rem}
  footer{padding-bottom:5rem}
@@ -140,7 +141,7 @@ footer{background:#211b1a;color:rgba(245,242,237,.7);padding:2rem 0;font-size:.9
    <div><div class="ph"><img src="images/WhatsApp%20Image%202026-12-09%20at%2010.07.12%20AM%207.jpeg" alt="Guest laughing while holding a baby" loading="lazy"></div><h3>Retouched on the Night</h3><p>We pick and edit the best shot of each guest while dinner is served.</p></div>
    <div><div class="ph"><img src="images/WhatsApp%20Image%202026-12-09%20at%2010.07.13%20AM.jpeg" alt="Groomsmen posing on the portrait set" loading="lazy"></div><h3>A Print to Take Home</h3><p>Matted fine art prints, ready at the reception for guests to collect.</p></div>
   </div>
-  <p class="plus reveal"><em>And for you,</em> an online gallery of everyone who came to celebrate.</p>
+  <p class="plus reveal"><span><em>And for you,</em> an online gallery of everyone who came to celebrate.</span></p>
  </div>
 </section>
 
